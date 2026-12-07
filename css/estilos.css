@@ -1,0 +1,21 @@
+/*reset y los elementos*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: var(--fuente-texto);
+    font-size: var(--texto-base);
+    font-weight: var(--peso-normal);
+    line-height: var(--interlineado-texto);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+h1,h2,h3 {
+    margin:  0 0 var(--espacio-s);
+    font-family: var(--fuente-titulos);
+    font-weight: var(--peso-titulos);
+    line-height: var(--interlineado-titulos);
+}

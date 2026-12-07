@@ -1,0 +1,58 @@
+:root {
+    --color-primario: #5b2a86;
+    --color-primario-oscuro: #40205f;
+    --color-acento: #f2c14e;
+    --color-fondo: #f7f4fb;
+    --color-superficie: #ffffff;
+    --color-texto: #241b2f;
+    --color-texto-suave: #5f566b;
+    --color-borde-suave: #dcd5e5;
+    --color-enlace: var(--color-primario);
+    --color-texto-sobre-primario: #ffffff;
+    --color-texto-sobre-acento: #241b2f;
+    --color-dado: #f2c14e;
+
+    --fuente-titulos: "Fredoka", sans-serif;
+    --fuente-texto: "Nunito", sans-serif;
+
+    --peso-titulos: 600;
+    --peso-normal: 400;
+    --peso-negrita: 700;
+
+    --interlineado-texto: 1.5;
+    --interlineado-titulos: 1.2;
+    --interlineado-portada: 1.1;
+
+    --texto-portada: clamp(2.5rem, 2.1286rem + 1.5238vw, 3.5rem);
+    --texto-h1: clamp(2rem, 1.7214rem + 1.1429vw, 2.75rem);
+    --texto-h2: clamp(1.625rem, 1.4857rem + 0.5714vw, 2rem);
+    --texto-h3: clamp(1.25rem, 1.1571rem + 0.381vw, 1.5rem);
+    --texto-entradilla: 1.25rem;
+    --texto-base: 1rem;
+    --texto-pequeno: 0.875rem;
+
+    --espacio-superpeque: 0.25rem;  /*xxs*/
+    --espacio-pequenito: 0.5rem;  /*xs*/
+    --espacio-pequeno: 1rem;    /*s*/
+    --espacio-mid: 1.5rem;  /*m*/
+    --espacio-long: 2rem;   /*l*/
+    --espacio-xl: 3rem;
+    --espacio-xxl: 4rem;
+
+    --columnas: 12;
+    --ancho-maximo: 70rem;
+    --margen-lateral: 1rem;
+    --media: 1rem;   /*medianil*/
+    --ancho-minimo-tarjeta: 16rem;
+
+    --radio-boton: 999px;
+    --radio-tarjeta: 0.75rem;
+    --radio-etiqueta: 0.25rem;
+    --sombra: 0 2px 8px rgba(36, 27, 47, 0.12);
+}
+@media (min-width: 48rem){
+    :root{
+        --margen-lateral: 1.5rem;
+        --media: 1.5rem;    /*medianil*/
+    }
+}
