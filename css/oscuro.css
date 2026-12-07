@@ -1,0 +1,10 @@
+/*ESTE ES EL TEMA OSCURO*/
+:root {
+    --color-fondo: #15111b;
+    --color-superficie: #211a2a;
+    --color-texto: #eee9f4;
+    --color-texto-suave: #b8aec6;
+    --color-borde-suave: #3b3247;
+    --color-enlace: #cba6f0;
+    --sombra: none;
+}
