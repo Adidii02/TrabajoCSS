@@ -4,6 +4,7 @@
 *::after {
     box-sizing: border-box;
 }
+
 body {
     margin: 0;
     font-family: var(--fuente-texto);
@@ -13,9 +14,45 @@ body {
     color: var(--color-texto);
     background-color: var(--color-fondo);
 }
+
 h1,h2,h3 {
     margin:  0 0 var(--espacio-pequeno);
     font-family: var(--fuente-titulos);
     font-weight: var(--peso-titulos);
     line-height: var(--interlineado-titulos);
+}
+
+h1 {
+    font-size: var(--texto-h1);
+}
+
+h2 {
+    font-size: var(--texto-h2);
+}
+
+h3{
+    font-size: var(--texto-h3);
+}
+
+p{
+    margin:  0 0 var(--espacio-pequeno);
+}
+
+a{
+    color: var(--color-enlace);
+    font-weight: var(--peso-negrita);
+}
+
+a:focus-visible, [tabindex]:focus-visible {
+    outline: 2px solid var(--color-texto);
+    outline-offset: 2px;
+}
+
+img, svg{
+    display: block;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
 }
