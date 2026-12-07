@@ -14,7 +14,7 @@ body {
     background-color: var(--color-fondo);
 }
 h1,h2,h3 {
-    margin:  0 0 var(--espacio-s);
+    margin:  0 0 var(--espacio-pequeno);
     font-family: var(--fuente-titulos);
     font-weight: var(--peso-titulos);
     line-height: var(--interlineado-titulos);
