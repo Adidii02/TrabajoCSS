@@ -13,14 +13,34 @@
         --color-borde-suave: #000000;
         --color-texto-sobre-primario: #000000;
         --color-texto-sobre-acento: #000000;
+
+        --texto-portada: 24pt;
+        --texto-h1: 22pt;
+        --texto-h2: 18pt;
+        --texto-h3: 14pt;
+        --texto-entradilla: 12pt;
         --texto-base: 12pt;
+        --texto-pequeno: 12pt;
+
+        --espacio-superpeque: 2pt;
+        --espacio-pequenito: 4pt;
+        --espacio-pequeno: 8pt;
+        --espacio-mid: 12pt;
+        --espacio-long: 16pt;
+        --espacio-xl: 24pt;
+        --espacio-xxl: 32pt;
+
+        --margen-lateral: 0;
+        --media: var(--espacio-pequeno);
+        --ancho-maximo: none;
+
         --sombra: none;
     }
 
     * {
-        color: #000000 !important;
+        color: var(--color-texto) !important;
         background-color: transparent !important;
-        box-shadow: none !important;
+        box-shadow: var(--sombra) !important;
     }
 
     body {
@@ -37,8 +57,8 @@
     }
 
     .contenedor {
-        max-width: none;
-        padding: 0;
+        max-width: var(--ancho-maximo);
+        padding: var(--margen-lateral);
     }
 
     .seccion, .portada, .cifras, .pie {
@@ -58,8 +78,8 @@
     }
 
     .tarjeta, .precio {
-        border: 1px solid #000000;
-        box-shadow: none;
+        border: 1px solid var(--color-borde-suave);
+        box-shadow: var(--sombra);
     }
 
     .etiqueta-esquina, .precio-destacado .etiqueta-esquina {
@@ -70,11 +90,11 @@
 
     .cifras, .pie {
         background-color: transparent;
-        color: #000000;
+        color: var(--color-texto);
     }
 
     .pie-enlaces {
-        border-top: 1px solid #000000
+        border-top: 1px solid var(--color-borde-suave);
     }
 
     .tabla-desplazable {
@@ -88,7 +108,7 @@
 
     .tabla th, .tbla td {
         padding: var(--espacio-pequenito);
-        border-bottom: 1px solid #000000;
+        border-bottom: 1px solid var(--color-borde-suave);
     }
 
     a[href^="http"]::after {
