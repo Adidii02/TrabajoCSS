@@ -1,0 +1,99 @@
+@page {
+    size: A4;
+    margin: 2cm;
+}
+
+@media print {
+    :root {
+        --color-fondo: #ffffff;
+        --color-superficie: #ffffff;
+        --color-texto: #000000;
+        --color-texto-suave: #000000;
+        --color-enlace: #000000;
+        --color-borde-suave: #000000;
+        --color-texto-sobre-primario: #000000;
+        --color-texto-sobre-acento: #000000;
+        --texto-base: 12pt;
+        --sombra: none;
+    }
+
+    * {
+        color: #000000 !important;
+        background-color: transparent !important;
+        box-shadow: none !important;
+    }
+
+    body {
+        font-size: var(--texto-base);
+        background-color: var(--color-fondo);
+    }
+
+    .menu, .botones, .boton, .portada-imagen, .tarjeta-icono {
+        display: none;
+    }
+
+    .cabecera {
+        position: static;
+    }
+
+    .contenedor {
+        max-width: none;
+        padding: 0;
+    }
+
+    .seccion, .portada, .cifras, .pie {
+        padding: var(--espacio-pequeno) 0;
+    }
+
+    .portada-contenido {
+        display: block;
+    }
+
+    .tarjeta, .precio, .evento, .tabla tr {
+        break-inside: avoid;
+    }
+
+    h1, h2, h3 {
+        break-after: avoid;
+    }
+
+    .tarjeta, .precio {
+        border: 1px solid #000000;
+        box-shadow: none;
+    }
+
+    .etiqueta-esquina, .precio-destacado .etiqueta-esquina {
+        position: static;
+        transform: none;
+        margin-bottom: var(--espacio-pequenito);
+    }
+
+    .cifras, .pie {
+        background-color: transparent;
+        color: #000000;
+    }
+
+    .pie-enlaces {
+        border-top: 1px solid #000000
+    }
+
+    .tabla-desplazable {
+        overflow: visible;
+    }
+
+    .tabla {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .tabla th, .tbla td {
+        padding: var(--espacio-pequenito);
+        border-bottom: 1px solid #000000;
+    }
+
+    a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        font-weight: normal;
+        overflow-wrap: anywhere;
+    }
+}

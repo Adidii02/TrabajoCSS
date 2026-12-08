@@ -7,7 +7,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/oscuro.css" media="screen and (prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="css/impresion.css" media="print">
 </head>
 <body>
   <!-- Iconos de Tabler Icons (https://tabler.io/icons), licencia MIT -->
@@ -38,7 +41,9 @@
             <a class="boton boton-contorno" href="torneos.html">Ver torneos</a>
           </div>
         </div>
-        <img class="portada-imagen" src="img/portada-960.jpg" alt="Dados, fichas y cartas alrededor de un tablero" width="1440" height="960">
+       <img class="portada-imagen" src="img/portada-960.jpg" srcset="img/portada-480.jpg 480w, img/portada-960.jpg 960w, img/portada-1440.jpg 1440w"
+            sizes="(min-width: 1168px) 453px, (min-width: 768px) 40vw, calc(100vw - 32px)"
+            alt="Dados, fichas y cartas alrededor de un tablero" width="1440" height="960">
       </div>
     </section>
 
